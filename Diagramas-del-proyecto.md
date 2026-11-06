@@ -12,3 +12,9 @@
 
 ## Diagrama patron strategy
 <img width="2800" height="2000" alt="patron-strategy" src="https://github.com/user-attachments/assets/ad246c3f-6bc1-480c-8a99-7790b771c303" />
+
+## Diagrama patron Mediator
+<img width="3000" height="2400" alt="patron-mediator" src="https://github.com/user-attachments/assets/465caa62-d3fa-4e77-9d66-09b6b1ca7b6f" />
+
+## Funcionamiento en la vista del patron Mediator
+<img width="672" height="559" alt="image" src="https://github.com/user-attachments/assets/ff7efdee-c930-4f4a-bf30-94e24981a768" />
