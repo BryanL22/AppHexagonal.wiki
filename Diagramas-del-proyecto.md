@@ -25,3 +25,6 @@
 
 <img width="2800" height="2400" alt="patron-state" src="https://github.com/user-attachments/assets/44903f6c-3458-42ab-a01e-ef7e142bec6b" />
 
+## Summary
+<img width="1919" height="812" alt="image" src="https://github.com/user-attachments/assets/1a0ecf08-f196-4374-9636-7f43ae696139" />
+
